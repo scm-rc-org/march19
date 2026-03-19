@@ -1,4 +1,4 @@
-000100 CHECK-SQLCODE-PARA.                                                      
+000100 CHECK-SQLCODE-PARAadfasdsadsadasdasdasdsdasdasdas                        
 000200       EVALUATE TRUE                                                      
 000300         WHEN SQLCODE = 0                                                 
 000400           CONTINUE                                                       
